@@ -231,18 +231,6 @@ Example: `feat(skills): add solidstats-shared-review-standards`
 Commit and push policy comes from the managed block at the start of this file.
 Do not restate it here; `solid-stats/agent-instructions/shared/AGENTS.md` is the source of truth.
 
-## Scripts
-
-Maintenance scripts live in `scripts/`. They are **not** skills — they are local dev utilities.
-
-<!-- markdownlint-disable MD060 -->
-
-| Script | Purpose |
-|--------|---------|
-| `scripts/update-all-skills.sh` | Updates global skills and every project's skills on the machine in one pass. Run from any location: `./scripts/update-all-skills.sh`. Supports `--dry-run`. |
-
-<!-- markdownlint-enable MD060 -->
-
 ## What not to do
 
 - Do not store project source code, migrations, or configuration here.

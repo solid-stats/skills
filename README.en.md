@@ -48,18 +48,6 @@ npx skills update -p         # current project's skills-lock.json only
 npx skills update -g -p      # both, no prompt
 ```
 
-To update **all skills everywhere** (global + every project on the machine) in
-one
-command:
-
-```bash
-bash ./scripts/update-all-skills.sh
-```
-
-This runs `npx skills update` for the global lock and every `skills-lock.json`
-under
-`~/Projects`. Run it with `--dry-run` to preview without changes.
-
 ## Available skills
 
 The v1 skill set. Status: `Planned` (not started) · `WIP` (in progress) ·

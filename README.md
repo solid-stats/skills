@@ -38,7 +38,6 @@ npx skills add solid-stats/skills/<skill-name>
 
 ```bash
 npx skills update            # спросит область: Project / Global / Both
-bash ./scripts/update-all-skills.sh   # обновить всё везде (глобальные + все проекты)
 ```
 
 ## Каталог навыков
